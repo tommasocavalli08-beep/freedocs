@@ -254,29 +254,15 @@ export default function PromptRepositoryPreview() {
   return (
     <div className="min-h-screen bg-[#0f1115] text-[#c9c9c9]">
       
-      <section className="relative overflow-hidden border-b border-[#c9c9c9]/10">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(251, 251, 251, 0.15),transparent_35%)]" />
+      <section className="relative border-b border-white/10">
+        <div className="relative h-[320px] w-full overflow-hidden">
+          <img
+            src="/freedocs_header.png"
+            alt="Header"
+            className="h-full w-full object-cover"
+          />
 
-        <div className="relative mx-auto max-w-7xl px-6 py-4">
-          <div className="max-w-3xl">
-            <div className="flex items-center gap-4">
-              <img
-                src="/logo_transparente.png"
-                alt="Logo"
-                className="h-50 w-50 object-contain"
-              />
-
-              <div>
-                <h1 className="text-xl font-bold tracking-tight">
-                  FreeDoc$ Prompt Repository
-                </h1>
-
-                <p className="text-sm text-[#c9c9c9]">
-                  Coleção de prompts para médicos
-                </p>
-              </div>
-            </div>
-          </div>
+          
         </div>
       </section>
 
